@@ -34,6 +34,7 @@ export default function UpgradePage() {
   const [error, setError] = useState('')
 
   const handleUpgrade = async (plan: 'scan' | 'starter' | 'professional') => {
+    if (plan === 'starter' || plan === 'professional') return
     setLoading(plan)
     setError('')
     try {
